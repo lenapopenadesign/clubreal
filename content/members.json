@@ -116,6 +116,11 @@
       ]
     },
     {
+      "name": "Ing. Sandra Hochleitner, MSc MRICS",
+      "role": "Ordentliches Mitglied",
+      "location": "Wien"
+    },
+    {
       "name": "Mag. Peter Höflechner, FRICS",
       "role": "Ordentliches Mitglied",
       "location": "Wien",
@@ -482,11 +487,6 @@
       "role": "Vorstand (Kassierin)",
       "location": "Niederösterreich",
       "links": []
-    },
-    {
-      "name": "Ing. Sandra Hochleitner, MSc MRICS",
-      "role": "Ordentliches Mitglied",
-      "location": "Wien"
     }
   ]
 }
