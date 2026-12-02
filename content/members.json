@@ -118,7 +118,13 @@
     {
       "name": "Ing. Sandra Hochleitner, MSc MRICS",
       "role": "Ordentliches Mitglied",
-      "location": "Wien"
+      "location": "Wien",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://www.reshadvisory.com/"
+        }
+      ]
     },
     {
       "name": "Mag. Peter Höflechner, FRICS",
